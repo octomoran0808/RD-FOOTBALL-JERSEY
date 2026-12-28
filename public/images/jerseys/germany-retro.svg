@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1F2937"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    
+  </defs>
+  <rect width="400" height="460" rx="20" fill="url(#bg)"/>
+  <circle cx="200" cy="210" r="150" fill="#111827" opacity="0.10"/>
+  <g filter="url(#shadow)">
+    <!-- Jersey silhouette -->
+    <path d="M140 62 L85 88 L42 162 L92 186 L112 142 L112 388 Q200 402 288 388 L288 142 L308 186 L358 162 L315 88 L260 62 Q232 90 200 90 Q168 90 140 62 Z" fill="#F9FAFB" stroke="#111827" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Collar -->
+    <path d="M142 62 Q200 105 258 62 Q230 92 200 92 Q170 92 142 62 Z" fill="#111827"/>
+    <!-- Sleeve cuffs -->
+    <path d="M42 162 L92 186 L99 172 L49 148 Z" fill="#111827"/>
+    <path d="M358 162 L308 186 L301 172 L351 148 Z" fill="#111827"/>
+    <!-- Chest badge -->
+    <circle cx="242" cy="156" r="20" fill="#111827" stroke="#DC2626" stroke-width="3"/>
+    <text x="242" y="161" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#FFFFFF">GER</text>
+    <!-- Brand mark -->
+    <path d="M146 154 L166 146 L156 164 Z" fill="#DC2626"/>
+    <!-- Sponsor bar -->
+    <rect x="132" y="212" width="136" height="34" rx="8" fill="#111827" fill-opacity="0.82"/>
+    <text x="200" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" letter-spacing="2" fill="#FFFFFF">GER STORE</text>
+  </g>
+  <rect x="24" y="408" width="352" height="32" rx="16" fill="#000000" fill-opacity="0.45"/>
+  <text x="200" y="429" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="12" letter-spacing="2" fill="#E5E7EB">1990 RETRO</text>
+</svg>
